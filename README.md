@@ -1,5 +1,10 @@
 # GlowBuffer
-[![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/fedsfarm/glowbuffer/blob/main/LICENSE) [![Matrix](https://img.shields.io/badge/Matrix-Join%20chat-green?logo=matrix&logoColor=white)](https://escape.feds.farm/#main:feds.farm) [![Donate](https://img.shields.io/badge/Donate-XMR%20%C2%B7%20BTC%20%C2%B7%20ETH-orange?logo=monero&logoColor=white&labelColor=555)](#donate)
+
+[![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/fedsfarm/glowbuffer/blob/main/LICENSE) [![Donate](https://img.shields.io/badge/Donate-XMR%20%C2%B7%20BTC%20%C2%B7%20ETH-orange?logo=monero&logoColor=white&labelColor=555)](#donate)
+
+**Project status**
+
+Semi-maintained, check [feds.farm](https://feds.farm/) for more details
 
 - Dropping files from Thunar into File Roller and other GTK4 apps works.
 - Holding Shift or Ctrl while dragging moves or copies.
@@ -89,21 +94,21 @@ plugin {
 
 If you want to contribute, you can check out the feature requests by users in the Discussions tab, or implement your own feature
 
-It will be merged if it builds and fits. If you aren't sure, you can contact me (see below)
+It will be merged if it builds and fits.
 
 AI code is allowed if it's submitted and tested by a human
 
 ## Donate
 
 #### XMR:
-`42uxSBp4aMyTAsPCMGEwHvJyGpemr1c7kdjtFsD5tnEsU7XsnYMjseyXBzLWHkruSWFGbQWagsh31bBRdU7vDNUBAzm1Mo4`  
+`42uxSBp4aMyTAsPCMGEwHvJyGpemr1c7kdjtFsD5tnEsU7XsnYMjseyXBzLWHkruSWFGbQWagsh31bBRdU7vDNUBAzm1Mo4`
 
 #### BTC:
 `bc1p2xkwf9elq8wgajtq2cc6zthuh4k998tgnk6365cnjqgal7mpd09q4jtfq8`
 
 #### ETH (ERC-20):
-`0xBD636eBD3a6b9F046930101657459E90DA370e81`  
+`0xBD636eBD3a6b9F046930101657459E90DA370e81`
 
----
+## Contact
 
-Email [root@feds.farm](mailto:root@feds.farm) or DM [@root:feds.farm](https://escape.feds.farm/#@root:feds.farm) on Matrix if you want your donation to be visible
+Check [feds.farm](https://feds.farm/)
